@@ -1,0 +1,65 @@
+#title{
+  height: 72px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+  font-size: 70px;
+}
+
+
+#banner{
+  height: 72px;
+  background-color: crimson;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  font-size: 18px;
+}
+
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 25px;
+}
+
+
+div h2{
+  font-size:40px;
+  margin-bottom: 0cm;
+}
+
+
+#list{
+  font-size:20px;
+}
+
+
+div p{
+  font-size: larger;
+}
+
+#content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+#list {
+  font-size: 20px;
+  width: 65%;
+}
+
+#images {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 35%;
+}
+
+#images img {
+  width: 250px;
+  height: 150px;
+}
