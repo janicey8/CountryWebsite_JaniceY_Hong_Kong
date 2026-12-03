@@ -68,3 +68,28 @@ div p{
   width: 350px;
   height: 250px;
 }
+
+#fest li{
+  font-size:24px;
+}
+
+#top {
+  font-size:26px;
+}
+
+#top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+  width: 35%;
+}
+
+#bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+  width: 35%;
+}
+
