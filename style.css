@@ -26,6 +26,9 @@ nav a {
   text-decoration: none;
   font-size: 25px;
 }
+a:hover{
+  color:yellow;
+}
 
 
 div h2{
