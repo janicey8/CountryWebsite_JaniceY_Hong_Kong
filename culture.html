@@ -7,45 +7,63 @@
     <link href="style.css" rel="stylesheet" type="text/css" />
     <script src="script.js"></script>
     <style>
-      #top {
+      #fest li{
+        font-size:24px;
+        font-family:sans-serif;
+      }
+
+      #fest a{
+        color: blue;
+        text-decoration: none;
+        font-size: 25px;
+      }
+
+      #fest a:hover{
+        color:yellow;
+        background-color:red;
+      }
+
+      #topp {
 
         font-size:26px;
       }
 
-      #top {
-         display: flex;
-        justify-content: center;
-        align-items: center;
-        justify-content: space-between;
-        width: 35%;
-      }
-
-      #bottom {
+      #tr #tl {
         display: flex;
         justify-content: center;
         align-items: center;
         justify-content: space-between;
-        width: 35%;
       }
 
-      #top #tr{
-        width:5px;
-        height:5px;
+      #bl #br {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        justify-content: space-between;
       }
 
-      #top #tl{
-        width:5px;
-        height:5px;
+      #bl #br #tr #tl {
+        flex:1;
       }
 
-      #bottom #bl{
-        width:5px;
-        height:5px;
+      div.polaroid #tr {
+        width: 80%;
+        background-color: white;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
       }
 
-      #bottom #br{
-        
+      img {
+        width: 2%;
+        height:2%
       }
+
+    div.container {
+      text-align: center;
+      padding: 10px 20px;
+    }
+
+
+      
      
     </style>
   </head>
@@ -64,7 +82,7 @@
     </nav>
 
     <div>
-      <div id="top">
+      <div id="topp">
         <h2>Festivals</h2>
         <p>Hong Kong celebrates both Chinese and Western holidays:</p>
       </div>
@@ -77,14 +95,11 @@
         </ul>
       </div>
 
-      <div id="top">
-        <div id="tr" class="sep"><img src="https://tse3.mm.bing.net/th/id/OIP.q-eSoG2tpWNGfipyVno_PgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"></div>
-        <div id="tl" class="sep"><img src="https://festivation.com/images/mid-autumn-festival-hong-kong-traditions-and-activities.webp"></div>
-      </div>
-      <div id="bottom">
-        <div id="br" class="sep"><img src="https://mmx.prnewswire.com/media/899033/Dragon_Boat_Festival.jpg?p=publish&w=950"></div>
-        <div id="bl" class="sep"><img src="https://tse2.mm.bing.net/th/id/OIP.fR3nrbgw4vRKBqfZXJ5s4QHaDt?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"></div>
-      </div>
+      <div class="polaroid">
+          <div id="tr" class="sep"><img src="https://tse3.mm.bing.net/th/id/OIP.q-eSoG2tpWNGfipyVno_PgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"></div>
+          <div id="tl" class="sep"><img src="https://festivation.com/images/mid-autumn-festival-hong-kong-traditions-and-activities.webp"></div>
+          <div id="br" class="sep"><img src="https://mmx.prnewswire.com/media/899033/Dragon_Boat_Festival.jpg?p=publish&w=950"></div>
+          <div id="bl" class="sep"><img src="https://tse2.mm.bing.net/th/id/OIP.fR3nrbgw4vRKBqfZXJ5s4QHaDt?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"></div>
       </div>
 
 
