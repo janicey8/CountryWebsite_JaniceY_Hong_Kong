@@ -7,7 +7,7 @@ body {
   margin: 0;
   padding: 12px;
   min-height: 100vh;
-  background-color: white;
+  background-color: whitesmoke;
   font-family: "Comic Sans MS", cursive;
   color: #45433e;
 }
@@ -41,7 +41,7 @@ body {
 }
 
 #banner a:hover {
-  color: red;
+  color: #DEC03C;
   text-decoration: underline;
 }
 
@@ -112,7 +112,7 @@ div p {
 
 .festival-text a {
   color: #45433e;
-  text-decoration: none;
+  text-decoration: underline;
   font-size: 20px;
 }
 
@@ -135,12 +135,14 @@ div p {
   box-shadow: 2px 3px 6px rgba(0,0,0,0.15);
   text-align: center;
   width: 100%;
+  border-radius:20px;
 }
 
 .polaroid img {
   width: 100%;
   height: 120px;
   object-fit: cover;
+  border-radius:20px;
 }
 
 .polaroid p {
