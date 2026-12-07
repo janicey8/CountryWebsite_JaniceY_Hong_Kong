@@ -6,66 +6,7 @@
     <title>CountryProject</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
     <script src="script.js"></script>
-    <style>
-      #fest li{
-        font-size:24px;
-        font-family:sans-serif;
-      }
 
-      #fest a{
-        color: blue;
-        text-decoration: none;
-        font-size: 25px;
-      }
-
-      #fest a:hover{
-        color:yellow;
-        background-color:red;
-      }
-
-      #topp {
-
-        font-size:26px;
-      }
-
-      #tr #tl {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        justify-content: space-between;
-      }
-
-      #bl #br {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        justify-content: space-between;
-      }
-
-      #bl #br #tr #tl {
-        flex:1;
-      }
-
-      div.polaroid #tr {
-        width: 80%;
-        background-color: white;
-        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-      }
-
-      img {
-        width: 2%;
-        height:2%
-      }
-
-    div.container {
-      text-align: center;
-      padding: 10px 20px;
-    }
-
-
-      
-     
-    </style>
   </head>
   <body>
     <div id="title" >
@@ -81,26 +22,107 @@
       <a href="gallery.html">Gallery</a>
     </nav>
 
-    <div>
-      <div id="topp">
+    <div class="festival-container">
+
+      <div class="festival-text">
         <h2>Festivals</h2>
         <p>Hong Kong celebrates both Chinese and Western holidays:</p>
-      </div>
-      <div id="fest">
+
         <ul>
-          <li><a href="chy.html">Chinese New Year</a> – lion dances, fireworks, flower markets.</li>
-          <li><a href="maf.html">Mid-Autumn Festival</a> – lanterns, mooncakes, Tai Hang Fire Dragon Dance. </li>
-          <li><a href="dbf.html">Dragon Boat Festival</a> – boat races and zongzi. </li>
-          <li><a href="cwny.html">Christmas & Western New Year</a> – reflecting its colonial legacy.</li>
+          <li><a href="https://en.wikipedia.org/wiki/Chinese_New_Year">Chinese New Year</a> – lion dances, fireworks, flower markets.</li>
+          <li><a href="https://en.wikipedia.org/wiki/Mid-Autumn_Festival">Mid-Autumn Festival</a> – lanterns, mooncakes, Tai Hang Fire Dragon Dance. </li>
+          <li><a href="https://en.wikipedia.org/wiki/Dragon_Boat_Festival">Dragon Boat Festival</a> – boat races and zongzi. </li>
+          <li><a href="https://en.wikipedia.org/wiki/Christmas_and_holiday_season">Christmas & Western New Year</a> – reflecting its colonial legacy.</li>
         </ul>
       </div>
 
-      <div class="polaroid">
-          <div id="tr" class="sep"><img src="https://tse3.mm.bing.net/th/id/OIP.q-eSoG2tpWNGfipyVno_PgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"></div>
-          <div id="tl" class="sep"><img src="https://festivation.com/images/mid-autumn-festival-hong-kong-traditions-and-activities.webp"></div>
-          <div id="br" class="sep"><img src="https://mmx.prnewswire.com/media/899033/Dragon_Boat_Festival.jpg?p=publish&w=950"></div>
-          <div id="bl" class="sep"><img src="https://tse2.mm.bing.net/th/id/OIP.fR3nrbgw4vRKBqfZXJ5s4QHaDt?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"></div>
+      <div class="image-container">
+
+        <div class="polaroid">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.q-eSoG2tpWNGfipyVno_PgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" >
+          <p>Chinese New Year</p>
+        </div>
+
+        <div class="polaroid">
+          <img src="https://festivation.com/images/mid-autumn-festival-hong-kong-traditions-and-activities.webp" >
+          <p>Mid-Autumn Festival</p>
+        </div>
+
+        <div class="polaroid">
+          <img src="https://mmx.prnewswire.com/media/899033/Dragon_Boat_Festival.jpg?p=publish&w=950" >
+          <p>Dragon Boat Festival</p>
+        </div>
+
+        <div class="polaroid">
+          <img src="https://mmx.prnewswire.com/media/899033/Dragon_Boat_Festival.jpg?p=publish&w=950" >
+          <p>Christmas & Western New Year</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="food-container">
+
+      <div class="food-text">
+        <h2>Food Culture</h2>
+        <p>Hong Kong cuisine blends Cantonese cooking with global flavors:</p>
+
+        <ul>
+          <li>Dim sum, milk tea, seafood, and street snacks are iconic.</li>
+          <li>Western cafés and bakeries coexist with traditional eateries.</li>
+        </ul>
       </div>
 
+      <div class="image-container">
 
+        <div class="polaroid">
+          <img src="https://lajollamom.com/wp-content/uploads/w3-webp/uploads/2018/07/hong-kong-dim-sum-scaled.jpg-595xh.webp" >
+        </div>
+
+        <div class="polaroid">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMnNvRUNevFoNiyAUGvxL11ogYRxmlQTscXXR2nXAACQ&s=10" >
+        </div>
+
+        <div class="polaroid">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1L_-SVMvAf5hawt7vuu3H0BMWT0EZH25ADuTwepZKXw&s=10" >
+        </div>
+
+        <div class="polaroid">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-UUWmXsIqVkkxVvMkvulvw358iruRsbNRaUjo6fR4Mg&s=10" >
+        </div>
+
+      </div>
+    </div>
+
+    <div class="life-container">
+
+      <div class="life-text">
+        <h2>Lifestyle & Identity</h2>
+
+        <ul>
+          <li>Hong Kongers often identify strongly with their local culture, shaped by history and modern global exposure. </li>
+          <li>Daily life blends modern urban living with traditional practices like tai chi in parks. </li>
+          <li>The city is known as “Asia’s World City”, reflecting its cosmopolitan character. </li>
+        </ul>
+      </div>
+
+      <div class="image-container">
+
+        <div class="polaroid">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBNRw2QcJBvJI9ohuAfuvm6K4aazexlroRR0M9wMDkuQ&s=10" >
+        </div>
+
+        <div class="polaroid">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8fwDnAk62wXs3Cewnd7kPeV3aZTTYFQMhNt0ccUEHNA&s=10" >
+        </div>
+
+        <div class="polaroid">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSssE2ebg1PqSAGnBl5rJxvAYMqCqaFth1bMYWL_94-lw&s=10" >
+        </div>
+
+        <div class="polaroid">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT217JFkOO0vWHhR0LGR-3Vk9zQHgXeyCoihWRmVNTPVw&s=10" >
+        </div>
+
+      </div>
     </div>
