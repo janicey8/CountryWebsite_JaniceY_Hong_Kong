@@ -344,7 +344,7 @@ body {
   width: 50%;
 }
 
-#landmarks-page .landmark:first-child {
+#landmarks-page .landmark {
   border-right: 2px solid #FF746C;
 }
 
@@ -396,7 +396,7 @@ body {
 }
 
 .right ul, .right{
-  color:#354968;
+  color:#4771af;
 }
 
 #landmarks-page .landmark-image {
@@ -419,4 +419,73 @@ body {
   border-top: 1px solid #d8685c;
 }
 
+/* Traditon */
+#Tea-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 10px 25px 20px;
+}
 
+#Tea-text {
+  width: 48%;
+}
+
+#Tea-text h2 {
+  font-size: 25px;
+  margin-bottom: 10px;
+  color: #f57167;
+}
+
+#Tea-text p, #Tea-text li {
+  font-size: 15px;
+  line-height: 1.5;
+  color:#197a88;
+}
+
+#Tea-image {
+  width: 30%;
+}
+
+#Tea-image img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+#tai-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 10px 25px 20px;
+}
+
+#tai-text {
+  width: 48%;
+}
+
+#tai-text h2 {
+  font-size: 25px;
+  margin-bottom: 10px;
+  color: #f57167;
+}
+
+#tai-text p, #tai-text li {
+  font-size: 15px;
+  line-height: 1.5;
+  color:#197a88;
+}
+
+#tai-image {
+  width: 30%;
+}
+
+#tai-image img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+}
