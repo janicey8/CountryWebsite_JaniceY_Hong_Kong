@@ -335,25 +335,44 @@ body {
 /* landmarks */
 
 #landmarks-page .landmarks-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  display: flex;
+  flex-wrap: wrap;
 }
 
 #landmarks-page .landmark {
   padding: 25px;
-  min-width: 0;
+  width: 50%;
 }
 
 #landmarks-page .landmark:first-child {
   border-right: 2px solid #FF746C;
 }
 
-#landmarks-page #Victoria h1, #landmarks-page #ttb h1 {
+#landmarks-page #Victoria h1 {
   text-align: center;
   font-size: 30px;
   font-weight: normal;
-  border-bottom: 1px solid #FF746C;
   padding-bottom: 12px;
+  border-radius: 25px;
+  background-color:
+  coral;
+}
+
+#Victoria h1{
+  color:rgb(181, 67, 25);
+}
+
+#landmarks-page #ttb h1{
+  text-align: center;
+  font-size: 30px;
+  font-weight: normal;
+  padding-bottom: 12px;
+  border-radius: 25px;
+  background-color:rgb(215, 66, 66);
+}
+
+#ttb h1{
+  color:rgb(101, 9, 9);
 }
 
 #landmarks-page .landmark-content {
@@ -366,10 +385,18 @@ body {
   width: 55%;
 }
 
-#landmarks-page .landmark-list ul {
+#landmarks-page .landmark-list-left ul {
   padding-left: 20px;
   font-size: 16px;
   line-height: 1.8;
+}
+
+.left ul, .left {
+  color:#ba9e25
+}
+
+.right ul, .right{
+  color:#354968;
 }
 
 #landmarks-page .landmark-image {
@@ -389,7 +416,7 @@ body {
   line-height: 1.8;
   text-align: justify;
   padding-top: 15px;
-  border-top: 1px solid #FF746C;
+  border-top: 1px solid #d8685c;
 }
 
 
