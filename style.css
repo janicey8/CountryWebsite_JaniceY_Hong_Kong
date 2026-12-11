@@ -83,8 +83,19 @@ body {
   color:#197a88;
 }
 
+@keyframes fadeAnimation {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
 #intro-image {
   width: 35%;
+  animation-name: fadeAnimation;
+  animation-duration: 3s;
+  animation-timing-function: ease;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: both;
 }
 
 #intro-image img {
@@ -139,15 +150,43 @@ body {
   padding: 10px;
 }
 
-.fact-card {
-  padding: 12px;
+@keyframes slideUpAnimation {
+  0% { transform: translateY(100px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.fact-card-left {
+  padding: 10px;
   border-radius: 25px;
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
+  animation-name: slideUpAnimation;
+  animation-duration: 1s;
+  animation-timing-function: ease;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: both;
 }
+
+.fact-card-right {
+  padding: 10px;
+  border-radius: 25px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  animation-name: slideUpAnimation;
+  animation-duration: 3s;
+  animation-timing-function: ease;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: both;
+}
+
 
 #flower {
   background-color: #94c7d0;
@@ -157,11 +196,18 @@ body {
   background-color: #7ea48f;
 }
 
-.fact-card img {
+.fact-card-left img {
   width: 100%;
-  height: 180px;
+  height: 250px;
   object-fit: cover;
-  border-radius: 0;
+  border-radius: 25px;
+}
+
+.fact-card-right img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 25px;
 }
 
 .fact-card h3 {
@@ -336,16 +382,11 @@ body {
 
 #landmarks-page .landmarks-grid {
   display: flex;
-  flex-wrap: wrap;
 }
 
 #landmarks-page .landmark {
   padding: 25px;
   width: 50%;
-}
-
-#landmarks-page .landmark {
-  border-right: 2px solid #FF746C;
 }
 
 #landmarks-page #Victoria h1 {
@@ -399,6 +440,11 @@ body {
   color:#4771af;
 }
 
+@keyframes flipAnimation {
+  0% { transform: perspective(400px) rotateY(0); }
+  100% { transform: perspective(400px) rotateY(360deg); }
+}
+
 #landmarks-page .landmark-image {
   width: 45%;
 }
@@ -409,6 +455,12 @@ body {
   object-fit: cover;
   border: 2px solid #FF746C;
   border-radius: 5px;
+  animation-name: flipAnimation;
+  animation-duration: 2s;
+  animation-timing-function: ease;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: both;
 }
 
 #landmarks-page .landmark-description p {
@@ -444,6 +496,11 @@ body {
   color:#663309;
 }
 
+@keyframes slideDownAnimation {
+  0% { transform: translateY(-100px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
 #Tea-image {
   width: 30%;
 }
@@ -453,6 +510,12 @@ body {
   height: 250px;
   object-fit: cover;
   border-radius: 12px;
+  animation-name: slideDownAnimation;
+  animation-duration: 2.3s;
+  animation-timing-function: ease;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: both;
 }
 
 #tai-section {
@@ -479,6 +542,11 @@ body {
   color:#507fbb;
 }
 
+@keyframes slideUpAnimation {
+  0% { transform: translateY(100px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
 #tai-image {
   width: 30%;
 }
@@ -488,4 +556,13 @@ body {
   height: 250px;
   object-fit: cover;
   border-radius: 12px;
+  animation-name: slideUpAnimation;
+  animation-duration: 2.3s;
+  animation-timing-function: ease;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: both;
 }
+
+/* Gallery */
+
