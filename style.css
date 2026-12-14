@@ -566,3 +566,11 @@ body {
 
 /* Gallery */
 
+.image-container-gal {
+  width: 55%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+}
