@@ -68,7 +68,7 @@ body {
 }
 
 #intro-text {
-  width: 48%;
+  width: 50%;
 }
 
 #intro-text h2 {
@@ -78,7 +78,7 @@ body {
 }
 
 #intro-text p {
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.5;
   color:#197a88;
 }
@@ -133,8 +133,8 @@ body {
 
 #list ul {
   padding-left: 20px;
-  font-size: 14px;
-  line-height: 1.7;
+  font-size: 20px;
+  line-height: 1.9;
 }
 
 #list li {
@@ -481,18 +481,18 @@ body {
 }
 
 #Tea-text {
-  width: 48%;
+  width: 53%;
 }
 
 #Tea-text h2 {
-  font-size: 25px;
+  font-size: 30px;
   margin-bottom: 10px;
   color: #d33429;
 }
 
 #Tea-text p, #Tea-text li {
-  font-size: 15px;
-  line-height: 1.5;
+  font-size: 17px;
+  line-height: 1.7;
   color:#663309;
 }
 
@@ -502,12 +502,12 @@ body {
 }
 
 #Tea-image {
-  width: 30%;
+  width: 40%;
 }
 
 #Tea-image img {
   width: 100%;
-  height: 250px;
+  height: 290px;
   object-fit: cover;
   border-radius: 12px;
   animation-name: slideDownAnimation;
@@ -527,18 +527,18 @@ body {
 }
 
 #tai-text {
-  width: 48%;
+  width:53%;
 }
 
 #tai-text h2 {
-  font-size: 25px;
+  font-size: 30px;
   margin-bottom: 10px;
   color: #07750d;
 }
 
 #tai-text p, #tai-text li {
-  font-size: 15px;
-  line-height: 1.5;
+  font-size: 17px;
+  line-height: 1.7;
   color:#507fbb;
 }
 
@@ -548,12 +548,12 @@ body {
 }
 
 #tai-image {
-  width: 30%;
+  width: 40%;
 }
 
 #tai-image img {
   width: 100%;
-  height: 250px;
+  height: 290px;
   object-fit: cover;
   border-radius: 12px;
   animation-name: slideUpAnimation;
