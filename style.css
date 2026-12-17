@@ -1,16 +1,27 @@
-/* Index */
-
-* {
-  box-sizing: border-box;
-}
+/* Title */
 
 body {
   margin: 0;
   padding: 12px;
   min-height: 100vh;
   background-color: #fff1e5;
-  font-family: "Comic Sans MS", cursive;
-  color: #343b53;
+  font-family: "Comic Sans MS";
+  display: flex;
+  flex-direction: column;
+}
+
+#footer {
+  height: 66px;
+  background-color: rgb(226, 31, 31);
+  color: rgb(243, 231, 66);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  width: 100%;
+  margin-top: auto;
+  text-align: center;
 }
 
 #title {
@@ -43,6 +54,7 @@ body {
   gap: 0;
   background-color: #ed777d;
   border-radius: 30px;
+  width: 100%;
   max-width: 850px;
   margin: 5px auto 15px;
   overflow: hidden;
@@ -58,6 +70,8 @@ body {
 #banner a:hover {
   background-color: #a24149;
 }
+
+/* Index */
 
 #intro-section {
   display: flex;
